@@ -1,0 +1,28 @@
+# Data files (Sensitive)
+*.csv
+*.xlsx
+*.xls
+*.db
+
+# System files
+__pycache__/
+*.pyc
+.DS_Store
+~$*
+
+# Environment
+.env
+.venv/
+env/
+venv/
+
+# IDE
+.vscode/
+.idea/
+
+# Output
+output.txt
+*.png
+
+# Local-only files
+old_analysis_archive/
